@@ -1,0 +1,4 @@
+git config --global user.name "kang45549274-code"
+git config --global user.email "kang45549274@gmail.com"
+
+붙여넣기 할 때는 shift + insert
